@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>NewsRoom API</title>
     <meta name="description" content="NewsRoom: a headless CMS REST API built with Laravel 12, with versioned v1/v2 endpoints. Try it live with demo accounts.">
+    <!-- Link previews (LinkedIn, Slack, X): the image is public/og-image.jpg -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="NewsRoom API">
+    <meta property="og:description" content="NewsRoom: a headless CMS REST API built with Laravel 12, with versioned v1/v2 endpoints. Try it live with demo accounts.">
+    <meta property="og:url" content="https://newsroom-hasan.vercel.app/">
+    <meta property="og:image" content="https://newsroom-hasan.vercel.app/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <style>
         :root { --bg: #fafafa; --surface: #fff; --border: #e4e4e7; --text: #52525b; --text-h: #09090b; --accent: #0e7490; --accent-bg: rgba(14, 116, 144, .08); }
         @media (prefers-color-scheme: dark) {
